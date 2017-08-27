@@ -1,7 +1,7 @@
 # InventoryFilled API
 
 InventoryFilled allows developers to use useful methods and events by using the InventoryFilled API.  
-You can find the javadocs on https://daniel-vd.github.io/InventoryFilled/.
+**You can find the javadocs on https://daniel-vd.github.io/InventoryFilled/.**
 
 ### Usage
 In the **InventoryFilledAPI** class you will find all methods you can use in your plugin.  
