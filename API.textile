@@ -1,2 +1,0 @@
-<iframe src="http://hoi.nl"></iframe>
-<h1>hoi</h1>
